@@ -7,56 +7,56 @@
   <text x="20" y="63" font-size="13" fill="#e38c00" font-weight="600"
         font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">SQL</text>
   <text x="380" y="63" font-size="12" fill="#57606a" text-anchor="end"
-        font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">25.29%</text>
+        font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">25.30%</text>
   <rect x="20" y="70" width="260" height="8" rx="4" fill="#eaedf0"/>
-  <rect x="20" y="70" width="65.75" height="8" rx="4" fill="#e38c00"/>
-  <!-- GitHub Actions -->
-  <text x="20" y="99" font-size="13" fill="#58a6ff" font-weight="600"
-        font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">GitHub Actions</text>
-  <text x="380" y="99" font-size="12" fill="#57606a" text-anchor="end"
-        font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">15.79%</text>
-  <rect x="20" y="106" width="260" height="8" rx="4" fill="#eaedf0"/>
-  <rect x="20" y="106" width="41.07" height="8" rx="4" fill="#58a6ff"/>
+  <rect x="20" y="70" width="65.77" height="8" rx="4" fill="#e38c00"/>
   <!-- TypeScript -->
-  <text x="20" y="135" font-size="13" fill="#3178c6" font-weight="600"
+  <text x="20" y="99" font-size="13" fill="#3178c6" font-weight="600"
         font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">TypeScript</text>
+  <text x="380" y="99" font-size="12" fill="#57606a" text-anchor="end"
+        font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">16.12%</text>
+  <rect x="20" y="106" width="260" height="8" rx="4" fill="#eaedf0"/>
+  <rect x="20" y="106" width="41.91" height="8" rx="4" fill="#3178c6"/>
+  <!-- GitHub Actions -->
+  <text x="20" y="135" font-size="13" fill="#bc8cff" font-weight="600"
+        font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">GitHub Actions</text>
   <text x="380" y="135" font-size="12" fill="#57606a" text-anchor="end"
-        font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">15.49%</text>
+        font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">15.61%</text>
   <rect x="20" y="142" width="260" height="8" rx="4" fill="#eaedf0"/>
-  <rect x="20" y="142" width="40.26" height="8" rx="4" fill="#3178c6"/>
+  <rect x="20" y="142" width="40.58" height="8" rx="4" fill="#bc8cff"/>
   <!-- Docker -->
   <text x="20" y="171" font-size="13" fill="#2496ed" font-weight="600"
         font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Docker</text>
   <text x="380" y="171" font-size="12" fill="#57606a" text-anchor="end"
-        font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">12.17%</text>
+        font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">12.03%</text>
   <rect x="20" y="178" width="260" height="8" rx="4" fill="#eaedf0"/>
-  <rect x="20" y="178" width="31.63" height="8" rx="4" fill="#2496ed"/>
+  <rect x="20" y="178" width="31.28" height="8" rx="4" fill="#2496ed"/>
   <!-- React -->
   <text x="20" y="207" font-size="13" fill="#61dafb" font-weight="600"
         font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">React</text>
   <text x="380" y="207" font-size="12" fill="#57606a" text-anchor="end"
-        font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">9.93%</text>
+        font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">10.20%</text>
   <rect x="20" y="214" width="260" height="8" rx="4" fill="#eaedf0"/>
-  <rect x="20" y="214" width="25.83" height="8" rx="4" fill="#61dafb"/>
+  <rect x="20" y="214" width="26.51" height="8" rx="4" fill="#61dafb"/>
   <!-- HTML -->
   <text x="20" y="243" font-size="13" fill="#e34c26" font-weight="600"
         font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">HTML</text>
   <text x="380" y="243" font-size="12" fill="#57606a" text-anchor="end"
-        font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">8.41%</text>
+        font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">8.29%</text>
   <rect x="20" y="250" width="260" height="8" rx="4" fill="#eaedf0"/>
-  <rect x="20" y="250" width="21.86" height="8" rx="4" fill="#e34c26"/>
+  <rect x="20" y="250" width="21.56" height="8" rx="4" fill="#e34c26"/>
   <!-- Dart -->
   <text x="20" y="279" font-size="13" fill="#00B4AB" font-weight="600"
         font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Dart</text>
   <text x="380" y="279" font-size="12" fill="#57606a" text-anchor="end"
-        font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">7.39%</text>
+        font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">7.28%</text>
   <rect x="20" y="286" width="260" height="8" rx="4" fill="#eaedf0"/>
-  <rect x="20" y="286" width="19.21" height="8" rx="4" fill="#00B4AB"/>
+  <rect x="20" y="286" width="18.93" height="8" rx="4" fill="#00B4AB"/>
   <!-- CSS -->
   <text x="20" y="315" font-size="13" fill="#563d7c" font-weight="600"
         font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">CSS</text>
   <text x="380" y="315" font-size="12" fill="#57606a" text-anchor="end"
-        font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">2.90%</text>
+        font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">2.54%</text>
   <rect x="20" y="322" width="260" height="8" rx="4" fill="#eaedf0"/>
-  <rect x="20" y="322" width="7.55" height="8" rx="4" fill="#563d7c"/>
+  <rect x="20" y="322" width="6.61" height="8" rx="4" fill="#563d7c"/>
 </svg>
